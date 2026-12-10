@@ -4,7 +4,7 @@
 
 ## [2. ビッグデータpython実行環境](https://github.com/ueharaLab/bigdata2_system_and_python)
 
-## [3. ビッグデータクローラー](https://github.com/ueharaLab/datascience_python1)
+## [3. ビッグデータクローラー](https://github.com/ueharaLab/bigdata3_crawler)
 
 ## [4. ビッグデータクローラー応用](https://github.com/ueharaLab/bigdata4_crawler2)
 
